@@ -1,0 +1,9 @@
+{
+  "name": "single-page-application-project",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node -e \"console.log('No automated tests defined yet.')\"",
+    "start": "python3 -m http.server 8000"
+  }
+}
